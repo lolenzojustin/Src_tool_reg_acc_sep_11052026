@@ -620,7 +620,6 @@ class MultiThread(QThread):
                         page.locator('//*[@id="myaccount_confirm_email"]').fill(local_part + "@lolenzo.com")
                         time.sleep(2)
                         page.get_by_role("button", name="Update").click()
-                        time.sleep(3)
                     else:
                         print("Kết thúc")
 
